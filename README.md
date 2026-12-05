@@ -1,6 +1,6 @@
 # Daily Spain Electricity Generation Report
 
-Sends you a daily email (around 12:00 Madrid local time) with:
+Sends a daily email (around 12:00 Madrid local time) with:
 - A pie chart of Spain's electricity generation mix, cumulative from 00:00 up to the moment it runs (~12:00) that same day
 - The renewable vs. non-renewable share (computed by explicitly summing known renewable technologies — solar, wind, hydro, etc. — not by trusting REE's own category label, which is unreliable across languages)
 - A table with the breakdown by technology (GWh and %)
